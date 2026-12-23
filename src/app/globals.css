@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Manrope Variable", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk Variable", system-ui, -apple-system, sans-serif;
+  --color-ink: #181714;
+  --color-muted: #625f58;
+  --color-paper: #fffaf3;
+  --color-surface: #ffffff;
+  --color-tint: #fff0dc;
+  --color-amber: #f8981e;
+  --color-amber-hover: #ffad3d;
+  --color-amber-dark: #a84f00;
+  --color-navy: #17324d;
+  --color-navy-deep: #102438;
+  --color-charcoal: #24211d;
+  --color-line: #ded8cf;
+}
+
+:root {
+  --ink: #181714;
+  --muted: #625f58;
+  --paper: #fffaf3;
+  --surface: #ffffff;
+  --tint: #fff0dc;
+  --accent: #f8981e;
+  --accent-dark: #a84f00;
+  --navy: #17324d;
+  --line: #ded8cf;
+  --shadow-soft: 0 1.5rem 4rem rgba(54, 37, 14, 0.11);
+  --shadow-card: 0 1rem 2.5rem rgba(54, 37, 14, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: "Manrope Variable", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: "Space Grotesk Variable", system-ui, -apple-system, sans-serif;
+}
+
+.vc-dot-bg {
+  background-color: var(--navy);
+  background-image:
+    radial-gradient(circle at 12% 20%, rgba(44, 88, 128, 0.72) 0, transparent 34%),
+    radial-gradient(circle at 88% 12%, rgba(248, 152, 30, 0.14) 0, transparent 28%);
+}
+
+.vc-warm-dots {
+  background-color: var(--tint);
+  background-image: radial-gradient(circle at 90% 10%, rgba(255, 255, 255, 0.9) 0, rgba(255, 255, 255, 0.9) 2px, transparent 2.5px);
+  background-size: 24px 24px;
+}
+
+/* Smooth focus visibility */
+:focus-visible {
+  outline: 3px solid #ffd7a5;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
